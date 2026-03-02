@@ -24,3 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Music"
 include(":app")
+include(":musicserver")
+include(":musicclient")
+include(":ipc")
